@@ -5,7 +5,7 @@ import { useTranslation } from "@/context/LanguageProvider"
 const skillData = {
   backend: ["Java 17/21", "Spring Boot", "C# / .NET", "ASP.NET Web API", "REST APIs", "Microservices"],
   frontend: ["React", "Next.js", "Angular", "TypeScript", "JavaScript ES6+", "Tailwind CSS"],
-  tools: ["PostgreSQL", "SQL Server", "Oracle", "Docker", "Git / GitHub", "JUnit / Mockito", "Scrum"],
+  tools: ["PostgreSQL / Supabase", "SQL Server", "Oracle PL/SQL", "Docker", "CI/CD (GitHub Actions)", "Git / GitHub", "JUnit / Mockito", "Scrum"],
 }
 
 export default function Skills() {

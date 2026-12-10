@@ -8,6 +8,26 @@ export type Project = {
 
 export const projects: Project[] = [
   {
+    title: "Almacén Digital — Multi-Tenant Commerce & POS",
+    description: {
+      es: "Plataforma SaaS multitenant de gestión comercial, POS y e-commerce (con tiendas activas como AG Mayorista y Aura Studio). Aislamiento por comercio mediante Row Level Security (RLS), sincronización de stock en tiempo real, panel con métricas y pipeline CI/CD con tests y escaneo de seguridad.",
+      en: "Multi-tenant SaaS platform for retail management, POS and e-commerce (powering active storefronts like AG Mayorista and Aura Studio). Tenant isolation via Row Level Security (RLS), real-time inventory sync, analytics dashboard and CI/CD pipeline with automated tests and security scanning."
+    },
+    stack: ["Next.js", "React", "TypeScript", "Tailwind CSS", "PostgreSQL", "Supabase (RLS)", "Recharts", "Vitest", "GitHub Actions"],
+    demo: "https://ag-mayorista.vercel.app",
+    github: "https://github.com/NicolasNievas/almacen-digital"
+  },
+  {
+    title: "NexoFit — PWA Fitness & Progress Tracker",
+    description: {
+      es: "Aplicación Web Progresiva (PWA) mobile-first con soporte offline para registrar entrenamientos, sobrecarga progresiva (e1RM), peso corporal, medidas, pasos y adherencia nutricional, con autenticación Google OAuth y gráficos de evolución.",
+      en: "Mobile-first Progressive Web App (PWA) with offline support to track workouts, progressive overload (e1RM), body weight, measurements, daily steps and nutrition adherence, featuring Google OAuth and progress charts."
+    },
+    stack: ["Next.js", "React", "TypeScript", "Tailwind CSS", "Supabase", "Recharts", "PWA"],
+    demo: "https://nexogym.vercel.app",
+    github: "https://github.com/NicolasNievas/nexofit"
+  },
+  {
     title: "Comanda Electrónica — SaaS",
     description: {
       es: "SaaS funcional de gestión gastronómica de principio a fin: 4 interfaces por rol (mozo, cocina, barra, caja) más panel admin con reportes, con pagos integrados vía Mercado Pago QR.",
